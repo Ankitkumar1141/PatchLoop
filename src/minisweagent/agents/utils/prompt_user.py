@@ -1,3 +1,5 @@
+from functools import cached_property
+
 from prompt_toolkit.formatted_text.html import HTML
 from prompt_toolkit.history import FileHistory
 from prompt_toolkit.shortcuts import PromptSession
@@ -5,8 +7,22 @@ from prompt_toolkit.shortcuts import PromptSession
 from minisweagent import global_config_dir
 
 _history = FileHistory(global_config_dir / "interactive_history.txt")
-prompt_session = PromptSession(history=_history)
-_multiline_prompt_session = PromptSession(history=_history, multiline=True)
+
+
+class _LazyPromptSession:
+    def __init__(self, *, multiline: bool = False):
+        self.multiline = multiline
+
+    @cached_property
+    def _session(self) -> PromptSession:
+        return PromptSession(history=_history, multiline=self.multiline)
+
+    def prompt(self, *args, **kwargs) -> str:
+        return self._session.prompt(*args, **kwargs)
+
+
+prompt_session = _LazyPromptSession()
+_multiline_prompt_session = _LazyPromptSession(multiline=True)
 
 
 def _multiline_prompt() -> str:
