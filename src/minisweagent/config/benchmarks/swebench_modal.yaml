@@ -4,7 +4,7 @@
 # It should be used together with the base swebench config:
 #
 # Usage:
-#   mini-extra swebench -c swebench -c swebench_modal [other options]
+#   patchloop-extra swebench -c swebench -c swebench_modal [other options]
 #
 # The configs are merged, with swebench_modal overriding the environment
 # settings to use Modal instead of Docker.

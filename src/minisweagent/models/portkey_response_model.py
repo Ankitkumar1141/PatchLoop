@@ -61,7 +61,7 @@ class PortkeyResponseAPIModel:
             raise ValueError(
                 "Portkey API key is required. Set it via the "
                 "PORTKEY_API_KEY environment variable. You can permanently set it with "
-                "`mini-extra config set PORTKEY_API_KEY YOUR_KEY`."
+                "`patchloop-extra config set PORTKEY_API_KEY YOUR_KEY`."
             )
 
         virtual_key = os.getenv("PORTKEY_VIRTUAL_KEY")
