@@ -33,7 +33,7 @@ model:
 Or via command line:
 
 ```bash
-mini -m "openai/gpt-5.2" --model-class litellm_response
+patchloop -m "openai/gpt-5.2" --model-class litellm_response
 ```
 
 ::: minisweagent.models.litellm_response_model

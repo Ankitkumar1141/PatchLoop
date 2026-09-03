@@ -23,7 +23,7 @@ This environment executes commands in [Modal](https://modal.com) sandboxes using
 
 Evaluate GPT-5 mini on SWE-bench using Modal:
 ```
-mini-extra swebench \
+patchloop-extra swebench \
     --config src/minisweagent/config/extra/swebench_modal.yaml \
     --subset verified \
     --split test \

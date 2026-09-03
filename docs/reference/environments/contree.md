@@ -32,7 +32,7 @@ This environment executes commands in [ConTree](https://contree.dev) sandboxes u
 
 Run mini-swe-agent like with any other environment:
 ```
-mini-extra swebench \
+patchloop-extra swebench \
     --subset verified \
     --split test \
     --workers 100

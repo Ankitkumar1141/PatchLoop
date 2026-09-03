@@ -2,7 +2,7 @@
 
 !!! abstract "Configuring mini"
 
-    * This guide shows how to configure the `mini` agent's global settings (API keys, default model, etc.).
+    * This guide shows how to configure the `patchloop` agent's global settings (API keys, default model, etc.).
       Basically anything that is set as environment variables or similar.
     * You should already be familiar with the [quickstart guide](../quickstart.md).
     * For more agent specific settings, see the [yaml configuration file guide](yaml_configuration.md).
@@ -13,7 +13,7 @@
 
 ## Setting global configuration
 
-All global configuration can be either set as environment variables, or in the `.env` file (the exact location is printed when you run `mini`).
+All global configuration can be either set as environment variables, or in the `.env` file (the exact location is printed when you run `patchloop`).
 Environment variables take precedence over variables set in the `.env` file.
 
 We provide several helper functions to update the global configuration.
@@ -21,30 +21,30 @@ We provide several helper functions to update the global configuration.
 For example, to set the default model and API keys, you can run:
 
 ```bash
-mini-extra config setup
+patchloop-extra config setup
 ```
 
 or to update specific settings:
 
 ```
-mini-extra config set KEY VALUE
+patchloop-extra config set KEY VALUE
 # e.g.,
-mini-extra config set MSWEA_MODEL_NAME "anthropic/claude-sonnet-4-5-20250929"
-mini-extra config set ANTHROPIC_API_KEY "sk-..."
+patchloop-extra config set MSWEA_MODEL_NAME "anthropic/claude-sonnet-4-5-20250929"
+patchloop-extra config set ANTHROPIC_API_KEY "sk-..."
 ```
 
 or to unset a key:
 
 ```bash
-mini-extra config unset KEY
+patchloop-extra config unset KEY
 # e.g.,
-mini-extra config unset ANTHROPIC_API_KEY
+patchloop-extra config unset ANTHROPIC_API_KEY
 ```
 
 You can also edit the `.env` file directly and we provide a helper function for that:
 
 ```bash
-mini-extra config edit
+patchloop-extra config edit
 ```
 
 To set environment variables (recommended for temporary experimentation or API keys):

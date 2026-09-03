@@ -10,7 +10,7 @@
         --8<-- "src/minisweagent/run/utilities/config.py"
         ```
 
-Utility to manage the global config file via `mini-extra config`.
+Utility to manage the global config file via `patchloop-extra config`.
 
 ::: minisweagent.run.utilities.config
 

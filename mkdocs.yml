@@ -1,4 +1,4 @@
-site_name: mini-SWE-agent documentation
+site_name: PatchLoop documentation
 site_url: https://mini-swe-agent.com
 theme:
   name: material
